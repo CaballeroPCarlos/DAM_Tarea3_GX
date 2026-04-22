@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">DAM_T3</string>
+    <string name="encabezado">Registro de Servicio</string>
+    <string name="datosCliente">DATOS DEL CLIENTE</string>
+    <string name="cliente">Cliente</string>
+    <string name="dni">DNI</string>
+    <string name="servicio">SERVICIO</string>
+    <string name="cosServicio">COSTO DEL SERVICIO</string>
+    <string name="cosInstalacion">COSTO DE INSTALACIÓN</string>
+    <string name="descuento">DESCUENTO</string>
+    <string name="totPagar">TOTAL A PAGAR</string>
+    <string name="simbolo">S/.</string>
+    <string name="opcion1">Dúo - Cámaras de Seguridad y Alarmas contra Robos</string>
+    <string name="opcion2">Trio - Cámaras de Seguridad - Alarmas contra Robos - Alarmas contra Incendio</string>
+    <string name="opcion3">Solo Cámaras de Seguridad</string>
+    <string name="opcion4">Solo Alarmas contra Robos</string>
+    <string name="opcion5">Solo Alarmas contra Incendio</string>
+    <string name="opcion6">Solo Cercos Eléctricos</string>
+    <string name="calcular">CALCULAR</string>
+    <string name="imprimir">IMPRIMIR</string>
+
+    <string name="imprRegistro">Imprimir Registro de Servicio</string>
+    <string name="resumen">RESUMEN SERVICIO</string>
+    <string name="volver">VOLVER</string>
+</resources>
